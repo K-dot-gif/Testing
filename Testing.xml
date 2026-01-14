@@ -1,0 +1,117 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="PNBProject">
+
+	  <test name="Test 1">
+		<classes>
+			<class name="org.pnb.testcases.PnbPlan" />
+		</classes>
+	</test>
+
+	<test name="Test 2">
+		<classes>
+			<class name="org.pnb.testcases.AuditPlanAutharization" />
+		</classes>
+	</test> 
+	
+	<!-- <test name="Test 3">
+		<classes>
+			<class name="org.pnb.testcases.AuditResultDetails" />
+		</classes>
+	</test>    -->
+
+	 <test name="Test 4">
+		<classes>
+			<class name="org.pnb.testcases.AuditSchedule" />
+		</classes>
+	</test>
+	
+	<test name="Test 5">
+		<classes>
+			<class name="org.pnb.testcases.AuditScheduleAuthorization" />
+		</classes>
+	</test>  
+	
+	<test name="Test 6">
+		<classes>
+			<class name="org.pnb.testcases.AuditCommencement" />
+		</classes>
+	</test>   
+	
+	  <test name="Test 7">
+		<classes>
+			<class name="org.pnb.testcases.AccountUploadScreen" />
+		</classes>
+	</test> 
+	
+	<test name="Test 8">
+		<classes>
+			<class name="org.pnb.testcases.Samplingscreen" />
+		</classes>
+	</test> 
+	
+	 <test name="Test 9">
+		<classes>
+			<class name="org.pnb.testcases.AuditObservation" />
+		</classes>
+	</test> 
+	
+	 <test name="Test 10">
+		<classes>
+			<class name="org.pnb.testcases.DataSheet" />
+		</classes>
+	</test>
+	
+	 <test name="Test 11">
+		<classes>
+			<class name="org.pnb.testcases.DraftRiskRating" />
+		</classes>
+	</test>  
+	
+ 	 <test name="Test 12">
+		<classes>
+			<class name="org.pnb.testcases.ExitMeeting" />
+		</classes>
+	</test> 
+	
+ 	<test name="Test 13">
+		<classes>
+			<class name="org.pnb.testcases.Wrapup" />
+		</classes>
+	</test> 
+	
+	<!-- <test name="Test 14">
+		<classes>
+			<class name="org.pnb.testcases.ZAOBranchMapping" />
+		</classes>
+	</test>  -->
+	
+ 	 <test name="Test 15">
+		<classes>
+			<class name="org.pnb.testcases.ObservationAuthorization" />
+		</classes>
+	</test> 
+	
+	<test name="Test 16">
+		<classes>
+			<class name="org.pnb.testcases.RiskRating" />
+		</classes>
+	</test>
+	 
+ 	<test name="Test 17">
+		<classes>
+			<class name="org.pnb.testcases.ReportRelease" />
+		</classes>
+	</test> 
+	
+	<test name="Test 18">
+		<classes>
+			<class name="org.pnb.testcases.ComplianceFlowTesting" />
+		</classes>
+	</test> 
+	
+	<test name="Test 19">
+		<classes>
+			<class name="org.pnb.testcases.AuditReportClosureScreen" />
+		</classes>
+	</test>
+</suite>

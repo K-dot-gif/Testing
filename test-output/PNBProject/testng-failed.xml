@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite guice-stage="DEVELOPMENT" name="Failed suite [PNBProject]">
+  <test name="Test 1">
+    <classes>
+      <class name="org.pnb.testcases.PnbPlan"/>
+    </classes>
+  </test> <!-- Test 1 -->
+  <test name="Test 2">
+    <classes>
+      <class name="org.pnb.testcases.AuditPlanAutharization"/>
+    </classes>
+  </test> <!-- Test 2 -->
+  <test name="Test 3">
+    <classes>
+      <class name="org.pnb.testcases.AuditResultDetails"/>
+    </classes>
+  </test> <!-- Test 3 -->
+  <test name="Test 4">
+    <classes>
+      <class name="org.pnb.testcases.AuditSchedule"/>
+    </classes>
+  </test> <!-- Test 4 -->
+  <test name="Test 5">
+    <classes>
+      <class name="org.pnb.testcases.AuditScheduleAuthorization"/>
+    </classes>
+  </test> <!-- Test 5 -->
+  <test name="Test 6">
+    <classes>
+      <class name="org.pnb.testcases.AuditCommencement"/>
+    </classes>
+  </test> <!-- Test 6 -->
+  <test name="Test 7">
+    <classes>
+      <class name="org.pnb.testcases.AccountUploadScreen"/>
+    </classes>
+  </test> <!-- Test 7 -->
+  <test name="Test 8">
+    <classes>
+      <class name="org.pnb.testcases.Samplingscreen"/>
+    </classes>
+  </test> <!-- Test 8 -->
+  <test name="Test 9">
+    <classes>
+      <class name="org.pnb.testcases.AuditObservation"/>
+    </classes>
+  </test> <!-- Test 9 -->
+  <test name="Test 10">
+    <classes>
+      <class name="org.pnb.testcases.DataSheet"/>
+    </classes>
+  </test> <!-- Test 10 -->
+  <test name="Test 11">
+    <classes>
+      <class name="org.pnb.testcases.DraftRiskRating"/>
+    </classes>
+  </test> <!-- Test 11 -->
+  <test name="Test 12">
+    <classes>
+      <class name="org.pnb.testcases.ExitMeeting"/>
+    </classes>
+  </test> <!-- Test 12 -->
+  <test name="Test 13">
+    <classes>
+      <class name="org.pnb.testcases.Wrapup"/>
+    </classes>
+  </test> <!-- Test 13 -->
+  <test name="Test 15">
+    <classes>
+      <class name="org.pnb.testcases.ObservationAuthorization"/>
+    </classes>
+  </test> <!-- Test 15 -->
+  <test name="Test 16">
+    <classes>
+      <class name="org.pnb.testcases.RiskRating"/>
+    </classes>
+  </test> <!-- Test 16 -->
+  <test name="Test 17">
+    <classes>
+      <class name="org.pnb.testcases.ReportRelease"/>
+    </classes>
+  </test> <!-- Test 17 -->
+  <test name="Test 18">
+    <classes>
+      <class name="org.pnb.testcases.ComplianceFlowTesting"/>
+    </classes>
+  </test> <!-- Test 18 -->
+  <test name="Test 19">
+    <classes>
+      <class name="org.pnb.testcases.AuditReportClosureScreen"/>
+    </classes>
+  </test> <!-- Test 19 -->
+</suite> <!-- Failed suite [PNBProject] -->
